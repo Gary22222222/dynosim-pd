@@ -1,0 +1,12 @@
+{
+  "series": "qwen_pd_formal_v2",
+  "plan_sha256": "d93373c9608ded7913172dd9126162228fd58aa957ebf6631fbe19cf1fe5b122",
+  "config_sha256": "9e96e3f482621a9f48d660fe94ae3de59e741324ac5c8c4dbdbcea1ac617d0e5",
+  "input_manifest_sha256": "ebd435649b14bacba54f2b816d22e9ca1ee0de9f0ea9f8107aef2189230ac399",
+  "critical_environment_manifest": "v2/environment_preservation.json",
+  "source_manifest": "v2/implementation_checks.json",
+  "profile_frozen": false,
+  "native_dynosim_extension_qualified": false,
+  "status": "historical snapshot; superseded by native-only contract",
+  "current_contract": "docs/PROFILE_DESIGN_ZH.md"
+}

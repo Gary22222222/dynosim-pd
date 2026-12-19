@@ -1,0 +1,163 @@
+{
+  "actual_gpu_hours": 10.045833333333334,
+  "reserved_total_gpu_hours": 10.045833333333333,
+  "by_phase": {
+    "A": 1.939166666666667,
+    "B": 1.416111111111111,
+    "C": 4.2572222222222225,
+    "D": 0.0,
+    "reserve": 2.4333333333333327
+  },
+  "jobs": [
+    {
+      "job_id": "3408404",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 1.1016666666666666,
+      "charged_or_reserved_gpu_hours": 1.1016666666666666
+    },
+    {
+      "job_id": "3408520",
+      "state": "FAILED",
+      "actual_gpu_hours": 0.0375,
+      "charged_or_reserved_gpu_hours": 0.0375
+    },
+    {
+      "job_id": "3408658",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 1.8386111111111112,
+      "charged_or_reserved_gpu_hours": 1.8386111111111112
+    },
+    {
+      "job_id": "3456665",
+      "state": "FAILED",
+      "actual_gpu_hours": 0.07055555555555555,
+      "charged_or_reserved_gpu_hours": 0.07055555555555555
+    },
+    {
+      "job_id": "3463982",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 0.0016666666666666668,
+      "charged_or_reserved_gpu_hours": 0.0016666666666666668
+    },
+    {
+      "job_id": "3472733",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 0.0022222222222222222,
+      "charged_or_reserved_gpu_hours": 0.0022222222222222222
+    },
+    {
+      "job_id": "3476531",
+      "state": "TIMEOUT",
+      "actual_gpu_hours": 0.9072222222222223,
+      "charged_or_reserved_gpu_hours": 0.9072222222222223
+    },
+    {
+      "job_id": "3477915",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 0.14444444444444443,
+      "charged_or_reserved_gpu_hours": 0.14444444444444443
+    },
+    {
+      "job_id": "3478048",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 0.06305555555555556,
+      "charged_or_reserved_gpu_hours": 0.06305555555555556
+    },
+    {
+      "job_id": "3523366",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 0.14555555555555555,
+      "charged_or_reserved_gpu_hours": 0.14555555555555555
+    },
+    {
+      "job_id": "3523388",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 1.0377777777777777,
+      "charged_or_reserved_gpu_hours": 1.0377777777777777
+    },
+    {
+      "job_id": "3523450",
+      "state": "FAILED",
+      "actual_gpu_hours": 0.07111111111111111,
+      "charged_or_reserved_gpu_hours": 0.07111111111111111
+    },
+    {
+      "job_id": "3523453",
+      "state": "FAILED",
+      "actual_gpu_hours": 0.0022222222222222222,
+      "charged_or_reserved_gpu_hours": 0.0022222222222222222
+    },
+    {
+      "job_id": "3523457",
+      "state": "FAILED",
+      "actual_gpu_hours": 0.0022222222222222222,
+      "charged_or_reserved_gpu_hours": 0.0022222222222222222
+    },
+    {
+      "job_id": "3528612",
+      "state": "FAILED",
+      "actual_gpu_hours": 0.07388888888888889,
+      "charged_or_reserved_gpu_hours": 0.07388888888888889
+    },
+    {
+      "job_id": "3529886",
+      "state": "FAILED",
+      "actual_gpu_hours": 0.008333333333333333,
+      "charged_or_reserved_gpu_hours": 0.008333333333333333
+    },
+    {
+      "job_id": "3564018",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 0.008888888888888889,
+      "charged_or_reserved_gpu_hours": 0.008888888888888889
+    },
+    {
+      "job_id": "3564428",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 0.01,
+      "charged_or_reserved_gpu_hours": 0.01
+    },
+    {
+      "job_id": "3564430",
+      "state": "FAILED",
+      "actual_gpu_hours": 0.0022222222222222222,
+      "charged_or_reserved_gpu_hours": 0.0022222222222222222
+    },
+    {
+      "job_id": "3564432",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 0.23333333333333334,
+      "charged_or_reserved_gpu_hours": 0.23333333333333334
+    },
+    {
+      "job_id": "3574134",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 0.026111111111111113,
+      "charged_or_reserved_gpu_hours": 0.026111111111111113
+    },
+    {
+      "job_id": "3587914",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 1.5238888888888888,
+      "charged_or_reserved_gpu_hours": 1.5238888888888888
+    },
+    {
+      "job_id": "3610785",
+      "state": "COMPLETED",
+      "actual_gpu_hours": 2.1466666666666665,
+      "charged_or_reserved_gpu_hours": 2.1466666666666665
+    },
+    {
+      "job_id": "3620518",
+      "state": "FAILED",
+      "actual_gpu_hours": 0.29833333333333334,
+      "charged_or_reserved_gpu_hours": 0.29833333333333334
+    },
+    {
+      "job_id": "3625020",
+      "state": "FAILED",
+      "actual_gpu_hours": 0.28833333333333333,
+      "charged_or_reserved_gpu_hours": 0.28833333333333333
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Functional smoke only: H200 polynomial timing; not GH200 measurement.
+traffic:
+  source:
+    type: synthetic-session
+    new_input_tokens_per_turn: 128
+    output_tokens_per_turn: 16
+    session: {turns: 3, shared_prefix_ratio: 0.5, prefix_groups: 2, inter_turn_delay_ms: 100}
+  load: {type: concurrency, concurrency: 2}
+  stop: {sessions: 4}
+engine:
+  mode: disaggregated
+  model: meta-llama/Meta-Llama-3.1-8B-Instruct
+  hardware: h200_sxm
+  backend: vllm
+  context_length: 4096
+  kv_transfer: {bytes_per_token: 131072, bandwidth_gb_per_second: 400, timing_mode: destination_missing}
+  workers:
+    prefill:
+      parallelism: {replicas: 1, tensor: 1, pipeline: 1, attention_data: 1, moe_tensor: 1, moe_expert: 1}
+      scheduler: {max_batched_tokens: 4096, max_sequences: 16}
+      kv_cache: {block_size: 64, prefix_caching: true, capacity: {type: fixed, blocks: 1024}}
+      timing: {type: polynomial}
+    decode:
+      parallelism: {replicas: 1, tensor: 1, pipeline: 1, attention_data: 1, moe_tensor: 1, moe_expert: 1}
+      scheduler: {max_batched_tokens: 4096, max_sequences: 16}
+      kv_cache: {block_size: 64, prefix_caching: true, capacity: {type: fixed, blocks: 1024}}
+      timing: {type: polynomial}
+router:
+  policy: round_robin
+  prefill_load_model: {type: none}
+planner: {policy: disabled}

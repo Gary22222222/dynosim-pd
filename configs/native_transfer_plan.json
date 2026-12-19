@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "scope": "same-node GH200 two GPU processes, LIBFABRIC/CXI manual progress",
+  "warmup": 10,
+  "measurements": 30,
+  "calibration": [
+    {
+      "tokens": 2048,
+      "concurrency": 1,
+      "mixed_state": false
+    },
+    {
+      "tokens": 512,
+      "concurrency": 1,
+      "mixed_state": false
+    },
+    {
+      "tokens": 8192,
+      "concurrency": 1,
+      "mixed_state": false
+    },
+    {
+      "tokens": 128,
+      "concurrency": 1,
+      "mixed_state": false
+    }
+  ],
+  "validation": [
+    {
+      "tokens": 256,
+      "concurrency": 8,
+      "mixed_state": false
+    },
+    {
+      "tokens": 4096,
+      "concurrency": 1,
+      "mixed_state": false
+    },
+    {
+      "tokens": 4096,
+      "concurrency": 4,
+      "mixed_state": true
+    },
+    {
+      "tokens": 12288,
+      "concurrency": 8,
+      "mixed_state": true
+    },
+    {
+      "tokens": 1024,
+      "concurrency": 8,
+      "mixed_state": false
+    },
+    {
+      "tokens": 1024,
+      "concurrency": 1,
+      "mixed_state": true
+    },
+    {
+      "tokens": 256,
+      "concurrency": 1,
+      "mixed_state": true
+    },
+    {
+      "tokens": 4096,
+      "concurrency": 4,
+      "mixed_state": false
+    },
+    {
+      "tokens": 12288,
+      "concurrency": 8,
+      "mixed_state": false
+    },
+    {
+      "tokens": 12288,
+      "concurrency": 1,
+      "mixed_state": true
+    },
+    {
+      "tokens": 256,
+      "concurrency": 1,
+      "mixed_state": false
+    },
+    {
+      "tokens": 1024,
+      "concurrency": 8,
+      "mixed_state": true
+    },
+    {
+      "tokens": 4096,
+      "concurrency": 1,
+      "mixed_state": true
+    },
+    {
+      "tokens": 4096,
+      "concurrency": 8,
+      "mixed_state": false
+    },
+    {
+      "tokens": 256,
+      "concurrency": 4,
+      "mixed_state": false
+    },
+    {
+      "tokens": 256,
+      "concurrency": 8,
+      "mixed_state": true
+    },
+    {
+      "tokens": 4096,
+      "concurrency": 8,
+      "mixed_state": true
+    },
+    {
+      "tokens": 12288,
+      "concurrency": 4,
+      "mixed_state": true
+    },
+    {
+      "tokens": 12288,
+      "concurrency": 1,
+      "mixed_state": false
+    },
+    {
+      "tokens": 12288,
+      "concurrency": 4,
+      "mixed_state": false
+    },
+    {
+      "tokens": 256,
+      "concurrency": 4,
+      "mixed_state": true
+    },
+    {
+      "tokens": 1024,
+      "concurrency": 4,
+      "mixed_state": true
+    },
+    {
+      "tokens": 1024,
+      "concurrency": 4,
+      "mixed_state": false
+    },
+    {
+      "tokens": 1024,
+      "concurrency": 1,
+      "mixed_state": false
+    }
+  ],
+  "layout": {
+    "attention_streams": 32,
+    "bytes_per_token_per_stream": 2048,
+    "attention_total_bytes_per_token": 65536,
+    "GDN_conv_bytes_per_request": 2949120,
+    "GDN_temporal_bytes_per_request": 150994944
+  },
+  "independence": "different Slurm job, different sizes, validation concurrency/state cases not fitted; immutable plan before sampling",
+  "native_model": "t=attention_bytes/bandwidth only; zero intercept; bandwidth frozen at calibration completion before independent validation",
+  "targets": {
+    "per_case_mean_APE_pct": 15,
+    "per_case_p95_APE_pct": 20
+  },
+  "source_sha256": {
+    "nixl_transfer_benchmark.py": "ffa2913de1589b50277816f56e2f34714bd6bb01bf4794096c3532d290b8175c",
+    "native_transfer_fit.py": "77a600c4ad9ff9166c84970a923dd4aa69eb8897f5fe52fbb9fb420c95ec4dca"
+  },
+  "mixed_micro_scope": "GDN total bytes matched in2 contiguous regions; actual SGLang state descriptor geometry is independently checked in serving validation job",
+  "serving_validation": {
+    "contexts": [
+      1024,
+      4096,
+      12288
+    ],
+    "concurrency": [
+      1,
+      4,
+      8
+    ],
+    "output_tokens": 2,
+    "warmup_batches": 10,
+    "measurement_batches": 30,
+    "calibration_job_id": "3523450",
+    "validation_job_id": "3523457",
+    "no_refit": true
+  }
+}

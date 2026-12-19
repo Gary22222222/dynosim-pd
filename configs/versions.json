@@ -1,0 +1,7 @@
+{
+  "dynamo_commit": "abc1952924b9e5bccb7ba6141cda097d63f21817",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "model_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "weights_downloaded": true,
+  "weight_manifest": "results/qwen_model_manifest.json"
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "SGLang 0.5.18; restored existing environment",
+  "files": {
+    "srt/models/qwen3_5.py": "cd580d4cd0dff194890e7b58bbc0a80d69bab1aea4ff5eb6c0b272e524bca782",
+    "srt/disaggregation/nixl/conn.py": "5795a6d1467ed832f9da7c20cd2aca08110e5fe71a5455bb86373a5aa1358237",
+    "srt/disaggregation/decode.py": "588cc64ecbf73c8ca691a139e78e4ade9942d584460be0a2b0c29369ba2814f6"
+  },
+  "hardware_validated_for_target": false,
+  "pd_state_correctness_validated": false
+}

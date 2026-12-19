@@ -1,0 +1,54 @@
+{
+  "reason": "user requires removal of all DynoSim extensions and native-only profile redesign",
+  "deleted": [
+    {
+      "path": "/u/jsun20/dynosim_pd/v2/models.py",
+      "sha256": "38fc309c55311a15bf32059c19223b7fedd63d4876232389ca323c51897cd302"
+    },
+    {
+      "path": "/u/jsun20/dynosim_pd/v2/test_components.py",
+      "sha256": "06b3f5cde669a2c3fc59510b98612c7d782f83a0ac4165904ead9b87d64b4be7"
+    },
+    {
+      "path": "/u/jsun20/dynosim_pd/v2/build_transfer_profile.py",
+      "sha256": "7330993b8a290681a030dd08d9383cf2f11b8c73a0ec6fdebf122c0f89db9484"
+    },
+    {
+      "path": "/u/jsun20/dynosim_pd/v2/native_integration_audit.json",
+      "sha256": "61cc48efa60f2d6f600f63f6cb30b62e9b561496b690e6594d65afb7fe580338"
+    },
+    {
+      "path": "/u/jsun20/dynosim_pd/v2/sdk_bridge.py",
+      "sha256": "8344f80df7fdabbdf4808396fb504cf0dba62bc5e34827f417e08c92bb8451b3"
+    },
+    {
+      "path": "/u/jsun20/dynosim_pd/v2/freeze_profiles.py",
+      "sha256": "09950ad944bf94185299754314eb61a328a616980cbdf5982aedd49c6271121f"
+    },
+    {
+      "path": "/u/jsun20/dynosim_pd/vendor/aisimulate-v0.12.0",
+      "kind": "official reference checkout acquired solely for extension work; removed"
+    },
+    {
+      "path": "/u/jsun20/dynosim_pd/vendor/aisimulate-0.12.0-source",
+      "kind": "official reference checkout acquired solely for extension work; removed"
+    },
+    {
+      "path": "/work/nvme/bcjw/jsun20/dynosim_pd/diagnostics/ab_acceptance/transfer_candidate.json",
+      "sha256": "d293ccc93b86725a7aad5d98dd7d409e7828d4978483f510cd4e3fabdebfd5a4",
+      "kind": "derived custom-model predictions; not raw hardware data"
+    },
+    {
+      "path": "/work/nvme/bcjw/jsun20/dynosim_pd/diagnostics/ab_acceptance/timing_holdout.json",
+      "sha256": "e4b9690b98e19e31ce7bb6d761ae9e0351ed1fd50dd3af3a99b2f1c539602a33",
+      "kind": "derived custom-model predictions; not raw hardware data"
+    },
+    {
+      "path": "/work/nvme/bcjw/jsun20/dynosim_pd/diagnostics/ab_acceptance/prefill_holdout_results.json",
+      "sha256": "54acffb412d965ad68e1837478ce265fe7e033d4c61e59054ea74915b8f0d352",
+      "kind": "derived custom-model predictions; not raw hardware data"
+    }
+  ],
+  "retained": "immutable hardware logs, calibration observations, serving instrumentation and environments; original Dynamo reference source is not a project extension",
+  "no_custom_runtime_extension": true
+}

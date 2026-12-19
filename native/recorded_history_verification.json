@@ -1,0 +1,14 @@
+{
+  "scope": "native full-prompt recorded-history mapping and concurrency mechanism",
+  "all27_cases_passed": true,
+  "local_contract_tests_passed": 8,
+  "script_sha256": "b4e711dc64a430f478b25f1e46fbd587a52a8b6dded63c4eead076b8e36af82b",
+  "test_sha256": "37a6cff07d4d7714e5bd1ba8be21bdc95b216a8585fa793531c2d4a70129b6c1",
+  "runtime_evidence_path": "/work/nvme/bcjw/jsun20/dynosim_pd/native/qualification/recorded_full_suite/summary.json",
+  "runtime_evidence_sha256": "6a084b56e61734adfca3a5550c0ba7441e780f1123cc0330604d9f7b23ec9cc0",
+  "measurement_requests_checked": 2880,
+  "warmup_rows_mapping_only": 432,
+  "formal_warmup_and_natural_realized_lengths_qualified": false,
+  "profile_frozen": false,
+  "GPU_hours_added": 0
+}

@@ -1,0 +1,41 @@
+{
+  "local_tests_passed": 11,
+  "python_syntax": "passed",
+  "shell_syntax": "passed",
+  "frozen_inputs": 27,
+  "native_extension_qualified": false,
+  "v2_validation_submitted": false,
+  "environment_unchanged": true,
+  "calibration_jobs": [
+    "3408520",
+    "3408658"
+  ],
+  "dual_track_input_equivalence": true,
+  "current_calibration_job_id": "3408658",
+  "source_hashes": {
+    "README.md": "65094f126c130e512b250faaad0ac695ab1c132e90a220a87402f5d02548b92c",
+    "budget.py": "62b621754bb1906da57684a8895a62994238c25fc41c7452a9fcf187dba2e2ba",
+    "build_engine_profile.py": "67a4c673b27afa34edcf3705d5cd2596831c85566c6d06ec60dca6305144fe50",
+    "calibrate_transfer.py": "824a6033e14e5e84d7b8f7263c33efaa1e11a020510a420f8881524c1daaff2d",
+    "calibration_driver.py": "cc65db83632edbf0b4239fd3a1e4fdd614f1cebf37fddf1e92597d8abd079525",
+    "client.py": "f77500134138c79c5a05ed8d07a50d4c524d5c322eb9de383e4d6d7c3711d2a7",
+    "freeze_profiles.py": "388434ad794a05b7e031b6c4f5567b9365b6cbcdfe55e520a873185148d83ce5",
+    "models.py": "38fc309c55311a15bf32059c19223b7fedd63d4876232389ca323c51897cd302",
+    "plot_pairs.py": "90f247d4bcf047a45ad26b1c18384f0a5af86939341307d53b5fa1b1f585d96d",
+    "prepare_inputs.py": "0529a8991d78e4308428712a76d89e4e8b526a7a746cf00dc252b1317d9efd9d",
+    "report.py": "656eefb0e0c8e21ccece91c3799569e93d407919900ac3cc0b07ff1d5c2b98d7",
+    "sdk_bridge.py": "edd196f343a50427d2d4602f41b331dc2fcb61ff20f9cea0a507824fd175816f",
+    "stage_a.sbatch": "7b50e0a96a24172553f2edb34a8cea62e0ec874c6f25eff1cce3394d94f9fe9f",
+    "stage_b.sbatch": "8889094036e54f85014aa7dfcde196cda5cf69f1c7575450adc3d74750ed95c0",
+    "stage_c.sbatch": "203bfffec7a72b00726ca20dd6c850feb2e8dc1800328316323560c1df944add",
+    "stage_d.sbatch": "59ae34317eb52dec258bc2d562758d48d9c6e2b26b19c31fac14e12e746b7b56",
+    "test_components.py": "06b3f5cde669a2c3fc59510b98612c7d782f83a0ac4165904ead9b87d64b4be7",
+    "test_transfer_observer.py": "f9e9376166889d20da7f961c1ec57423b978f16df1740f840ca1f0b9a23e323a",
+    "test_v2.py": "0ad3f39f4cd1769a6d2d40e617c670550baa64fa2c66d84f774a1bd5cbccefc6",
+    "transfer_observer.py": "277a0480f633cc64d7937caf802af5fd661243f8d6d700a5eab5f32d5cecb874",
+    "hooks/sitecustomize.py": "8f7cb5089a33ab50733629d26c468d3066b084b25e30845cf65c0b41d90c19c2",
+    "hooks_memory/sitecustomize.py": "a679fd674a084dcda2cb6302960c70fc6cf0d85b3dac32ce37d08828525c5466"
+  },
+  "status": "historical snapshot; superseded by native-only contract",
+  "current_contract": "docs/PROFILE_DESIGN_ZH.md"
+}

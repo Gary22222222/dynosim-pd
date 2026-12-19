@@ -1,0 +1,43 @@
+{
+  "series": "qwen_pd_formal_v1",
+  "model": "Qwen/Qwen3.8-27B",
+  "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "repeats": 3,
+  "orders": [
+    [
+      1,
+      2,
+      4,
+      8
+    ],
+    [
+      8,
+      4,
+      2,
+      1
+    ],
+    [
+      2,
+      8,
+      1,
+      4
+    ]
+  ],
+  "measurement_sessions": 10,
+  "turns": 10,
+  "warmup_sessions": 8,
+  "warmup_turns": 2,
+  "output_tokens": 128,
+  "context_length": 32768,
+  "seed": 42,
+  "tool_delay_ms": 0,
+  "inter_phase_barrier_s": 1,
+  "ignore_eos": true,
+  "enable_thinking": false,
+  "cuda_graph": false,
+  "max_running_requests": 16,
+  "memory_fraction": 0.85,
+  "sampler_ms": 100,
+  "trace_path": "/u/jsun20/swebench-workload/overlap_experiment/agentic_replay_traces.json",
+  "results_root": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v1"
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "scope": "native_unmodified",
+  "status": "draft",
+  "profile_kind": "native_npz",
+  "versions": {
+    "ai-dynamo": "1.5.1",
+    "ai-dynamo-runtime": "1.5.1",
+    "aisimulate": "0.12.0"
+  },
+  "workers": {
+    "prefill": {
+      "engine_type": "sglang",
+      "block_size": 1,
+      "num_gpu_blocks": 251692,
+      "max_num_seqs": 16,
+      "max_num_batched_tokens": 8192,
+      "enable_prefix_caching": true,
+      "enable_chunked_prefill": true,
+      "sglang": {
+        "page_size": 1,
+        "chunked_prefill_size": 8192,
+        "max_prefill_tokens": 16384
+      },
+      "kv_bytes_per_token": 65536,
+      "kv_transfer_timing_mode": "full_prompt",
+      "planner_profile_data": "/work/nvme/bcjw/jsun20/dynosim_pd/native/converted_A3408658/perf_data.npz"
+    },
+    "decode": {
+      "engine_type": "sglang",
+      "block_size": 1,
+      "num_gpu_blocks": 434915,
+      "max_num_seqs": 16,
+      "max_num_batched_tokens": 8192,
+      "enable_prefix_caching": false,
+      "enable_chunked_prefill": true,
+      "sglang": {
+        "page_size": 1,
+        "chunked_prefill_size": 8192,
+        "max_prefill_tokens": 16384
+      },
+      "kv_bytes_per_token": 65536,
+      "kv_transfer_timing_mode": "full_prompt",
+      "planner_profile_data": "/work/nvme/bcjw/jsun20/dynosim_pd/native/converted_A3408658/perf_data.npz"
+    }
+  },
+  "provenance": {
+    "attention_capacity_job_id": "3476531",
+    "timing": "converted independent GH200 aggregated-worker observations using installed native regression converter; performance not qualified",
+    "transfer": "native default bandwidth, not measured; inspect/report before review",
+    "kv_bytes_per_token": "attention-only BF16 65536; excludes GDN recurrent state",
+    "hardware_context_limit_tokens": 32768,
+    "runtime_context_limit": "SGLang max_model_len unsupported in this native path; validate trace length externally"
+  },
+  "limitations": [
+    "No custom runtime extension",
+    "No separate GDN transfer/state memory model",
+    "No detailed total-HBM/host-RSS prediction in verified replay output",
+    "Moocake length/hash trace semantics must not be labelled exact recorded-history closed-loop until separately validated"
+  ],
+  "qualification_path": "/work/nvme/bcjw/jsun20/dynosim_pd/native/converted_A3408658/qualification.json",
+  "calibration": {
+    "prefill": {
+      "origin": "independent_hardware_calibration",
+      "source_job_ids": [
+        "3408658"
+      ],
+      "source_role": "aggregated; shared P/D timing is an unvalidated assumption",
+      "dimensional_reduction": "prefill requested/actual batch1 prefix0 slice, decode actual batch plus sum(seq_lens) mapped to native KV fraction/mean context; native regression only",
+      "manifest_path": "/work/nvme/bcjw/jsun20/dynosim_pd/native/converted_A3408658/conversion_manifest.json"
+    },
+    "decode": {
+      "origin": "independent_hardware_calibration",
+      "source_job_ids": [
+        "3408658"
+      ],
+      "source_role": "aggregated; shared P/D timing is an unvalidated assumption",
+      "dimensional_reduction": "prefill requested/actual batch1 prefix0 slice, decode actual batch plus sum(seq_lens) mapped to native KV fraction/mean context; native regression only",
+      "manifest_path": "/work/nvme/bcjw/jsun20/dynosim_pd/native/converted_A3408658/conversion_manifest.json"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "scope": "real_hardware_measurement",
+  "status": "frozen",
+  "created_unix": 1794515438.5287461,
+  "model": "Qwen/Qwen3.8-27B",
+  "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "input_manifest": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/manifest.json",
+  "config_sha256": "9e96e3f482621a9f48d660fe94ae3de59e741324ac5c8c4dbdbcea1ac617d0e5",
+  "trace_sha256": "faa4691c6b632010386060cb7a0e419cd6def152025e1ee0fd169eccccd03b26",
+  "files_sha256": {
+    "/u/jsun20/dynosim_pd/configs/formal_v2.json": "9e96e3f482621a9f48d660fe94ae3de59e741324ac5c8c4dbdbcea1ac617d0e5",
+    "/u/jsun20/dynosim_pd/configs/versions.json": "e959b52d38fd15d77a3de06e89cb44f883a606ec1404b21be01f9eec919ff47b",
+    "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/manifest.json": "ebd435649b14bacba54f2b816d22e9ca1ee0de9f0ea9f8107aef2189230ac399",
+    "/u/jsun20/dynosim_pd/v2/environment_preservation.json": "83f6f6f429e01e0be2b0c893a98e904564da03b4d4f5b399fe14de42f1752988",
+    "/u/jsun20/dynosim_pd/v2/client.py": "83e9a64fababe63ed5e90bbbfc15ec83df3e9c9a1dcbc9893333759d784579a2",
+    "/u/jsun20/dynosim_pd/v2/stage_c.sbatch": "7846712537d3a23f051382419af13f1541041bd081094ce75fb592dfccdc5821",
+    "/u/jsun20/dynosim_pd/v2/stage_d.sbatch": "63b251452eddad7597bbd728fe3aac4a570817664b33ee00a6065e65e3f3eb5a",
+    "/u/jsun20/dynosim_pd/v2/managed_shutdown.py": "886ac34f40c52d51d47442de41e2835997ba411379cabe8b19ff5ccd12fbe26c",
+    "/u/jsun20/dynosim_pd/v2/measurement_protocol.py": "555988370960e1400b6ce1ba220aa1a274f5e771e7e3773fc0f4624e7c07d5d0",
+    "/u/jsun20/dynosim_pd/v2/audit_real_measurement.py": "966ccb04772b8543f2bdcb90f1490e30c18b9e5a2636375d5ee0c6c730388f21",
+    "/u/jsun20/dynosim_pd/v2/measurement_controller.py": "41ea5bc1176cb0b78dc27e325cc92cf94e63b0934c92a7d879970570db6ac220",
+    "/u/jsun20/dynosim_pd/v2/hooks_memory/sitecustomize.py": "5d3b4887fdbdc8a8b7dc6b0d2e325d58ade97219be8aad3852cac6c75095e4d0",
+    "/u/jsun20/dynosim_pd/scripts/qwen_pd_smoke_client.py": "3aec622ad560cdab68fc34268e64f7f1d8b534334f5365f9563609c091efea9c",
+    "/u/jsun20/dynosim_pd/scripts/host_memory.py": "bffb93871ccc3ac41852ba9380144db69c94fefc1db5f6b96c85426b719b4ebc",
+    "/u/jsun20/dynosim_pd/scripts/fetch_target_model.py": "575965aebf86ad5dc6280a7f3603425978ebcf6d235e6329f9603173e56550a5",
+    "/u/jsun20/venvs/sglang/lib/python3.12/site-packages/sglang/srt/disaggregation/nixl/conn.py": "5795a6d1467ed832f9da7c20cd2aca08110e5fe71a5455bb86373a5aa1358237",
+    "/u/jsun20/venvs/sglang/lib/python3.12/site-packages/sglang/srt/disaggregation/decode.py": "588cc64ecbf73c8ca691a139e78e4ade9942d584460be0a2b0c29369ba2814f6",
+    "/u/jsun20/nixl-install/lib64/plugins/libplugin_LIBFABRIC.so": "0fd3d609c013bf1999e682169d68db106d9bc560ad45622e75c269c3ac5f1ccc"
+  },
+  "expected_per_C_repeat": {
+    "configs": 8,
+    "measurement_requests": 800,
+    "warmup_requests": 128
+  },
+  "controlled": "strict128 output IDs, ignore EOS",
+  "natural": "normalEOS, max512; capture actual IDs/count/finish_reason, never replace actual length by cap",
+  "reset": "HTTP200 flush of each worker before each warmup; records body",
+  "barrier": "warmup fully DONE, reset both workers after warmup, then wait>=1second and measure cold",
+  "max_prompt_tokens": 16289,
+  "prompt_policy": "complete frozen input_ids; no truncation or length filtering",
+  "simulation_profile_status": "not claimed qualified; hardware collection authorized separately, parameter accuracy is a subsequent paired analysis"
+}

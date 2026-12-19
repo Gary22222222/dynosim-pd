@@ -1,0 +1,24 @@
+{
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "requested_name": "Qwen3.8-26B",
+  "candidate_name_resolution": "Qwen3.8-27B is the verified repository; equivalence to requested 26B remains unconfirmed",
+  "input_modality": "text",
+  "dtype": "bfloat16",
+  "tensor_parallel_size": 1,
+  "pipeline_parallel_size": 1,
+  "context_length": 4096,
+  "enable_prefix_caching": true,
+  "speculative_decoding": false,
+  "gpu_memory_utilization": 0.85,
+  "calibration_session_seed": 42,
+  "evaluation_session_seed": 43,
+  "initial_concurrency": [
+    1,
+    4,
+    8
+  ],
+  "repeats": 3,
+  "config_sha256": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+  "status": "candidate; backend and recurrent-state transfer not validated"
+}

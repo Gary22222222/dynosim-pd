@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "series": "qwen_pd_formal_v2",
+  "model": "Qwen/Qwen3.8-27B",
+  "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "serving_python": "/u/jsun20/venvs/sglang/bin/python",
+  "results_root": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2",
+  "trace_path": "/u/jsun20/swebench-workload/overlap_experiment/agentic_replay_traces.json",
+  "gpu_budget_hours": 12,
+  "phase_gpu_hours": {
+    "A": 2,
+    "B": 1,
+    "C": 4.5,
+    "D": 2,
+    "reserve": 2.5
+  },
+  "context_length": 32768,
+  "max_running_requests": 16,
+  "memory_fraction": 0.85,
+  "dtype": "bfloat16",
+  "seed": 42,
+  "cuda_graph": false,
+  "thinking": false,
+  "orders": [
+    [
+      1,
+      2,
+      4,
+      8
+    ],
+    [
+      8,
+      4,
+      2,
+      1
+    ],
+    [
+      2,
+      8,
+      1,
+      4
+    ]
+  ],
+  "tracks": {
+    "controlled": {
+      "output_tokens": 128,
+      "ignore_eos": true
+    },
+    "natural": {
+      "output_tokens": 512,
+      "ignore_eos": false
+    }
+  },
+  "sessions": 10,
+  "turns": 10,
+  "warmup_sessions": 8,
+  "warmup_turns": 2,
+  "tool_delay_ms": 0,
+  "holdout": [
+    {
+      "concurrency": 3,
+      "tool_delay_ms": 0,
+      "track": "controlled"
+    },
+    {
+      "concurrency": 6,
+      "tool_delay_ms": 100,
+      "track": "natural"
+    },
+    {
+      "concurrency": 12,
+      "tool_delay_ms": 1000,
+      "track": "natural"
+    }
+  ],
+  "holdout_sessions": 16,
+  "calibration": {
+    "batch": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "prefill_new_tokens": [
+      128,
+      512,
+      2048,
+      8192
+    ],
+    "prefix_tokens": [
+      0,
+      4096,
+      16384
+    ],
+    "decode_context": [
+      512,
+      2048,
+      8192,
+      16384
+    ],
+    "warmup": 10,
+    "samples": 30,
+    "holdout_batch": [
+      3,
+      6
+    ],
+    "holdout_context": [
+      1024,
+      6144,
+      12288
+    ],
+    "explicit_points": [
+      {
+        "kind": "prefill",
+        "batch": 3,
+        "new_tokens": 768,
+        "prefix": 0,
+        "split": "shape_holdout"
+      },
+      {
+        "kind": "prefill",
+        "batch": 3,
+        "new_tokens": 768,
+        "prefix": 4096,
+        "split": "shape_holdout"
+      },
+      {
+        "kind": "prefill",
+        "batch": 3,
+        "new_tokens": 3072,
+        "prefix": 0,
+        "split": "shape_holdout"
+      },
+      {
+        "kind": "prefill",
+        "batch": 3,
+        "new_tokens": 3072,
+        "prefix": 4096,
+        "split": "shape_holdout"
+      },
+      {
+        "kind": "prefill",
+        "batch": 6,
+        "new_tokens": 768,
+        "prefix": 0,
+        "split": "shape_holdout"
+      },
+      {
+        "kind": "prefill",
+        "batch": 6,
+        "new_tokens": 768,
+        "prefix": 4096,
+        "split": "shape_holdout"
+      },
+      {
+        "kind": "prefill",
+        "batch": 6,
+        "new_tokens": 3072,
+        "prefix": 0,
+        "split": "shape_holdout"
+      },
+      {
+        "kind": "prefill",
+        "batch": 6,
+        "new_tokens": 3072,
+        "prefix": 4096,
+        "split": "shape_holdout"
+      }
+    ]
+  },
+  "sampler_ms": 100,
+  "profile_requires": [
+    "engine_timing",
+    "transfer",
+    "memory",
+    "independent_host_overhead"
+  ],
+  "ready_for_validation": false
+}

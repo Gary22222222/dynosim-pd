@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "limit_gpu_hours": 20,
+  "phase_limits": {
+    "A": 4,
+    "B": 3,
+    "C": 6,
+    "D": 3,
+    "reserve": 4
+  },
+  "jobs": [
+    {
+      "job_id": "3408404",
+      "phase": "reserve",
+      "gpus": 2,
+      "wall_minutes": 45,
+      "kind": "v1 pilot; excluded from v2 validation"
+    },
+    {
+      "job_id": "3408520",
+      "phase": "A",
+      "gpus": 1,
+      "wall_minutes": 115,
+      "script": "/u/jsun20/dynosim_pd/v2/stage_a.sbatch",
+      "script_sha256": "d80a2eae627545df5d93bd9a1aba9e2f80d2e5e2c369b174086a17ee2ce3b2dd",
+      "submitted_unix": 1792371064.2556076
+    },
+    {
+      "job_id": "3408658",
+      "phase": "A",
+      "rep": null,
+      "gpus": 1,
+      "wall_minutes": 115,
+      "script": "/u/jsun20/dynosim_pd/v2/stage_a.sbatch",
+      "script_sha256": "7b50e0a96a24172553f2edb34a8cea62e0ec874c6f25eff1cce3394d94f9fe9f",
+      "submitted_unix": 1792371730.4269993
+    },
+    {
+      "job_id": "3456665",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 30,
+      "script": "/u/jsun20/dynosim_pd/v2/stage_b.sbatch",
+      "script_sha256": "3ca52f4e003f43d97fdad0fd378ae47b733180d2cc76f68de6134c00eb40787b",
+      "submitted_unix": 1792970127.6736248
+    },
+    {
+      "job_id": "3463982",
+      "phase": "reserve",
+      "rep": null,
+      "gpus": 1,
+      "wall_minutes": 3,
+      "script": "/u/jsun20/dynosim_pd/v2/network_probe.sbatch",
+      "script_sha256": "29b0a0a71de0cce6c602dead5fff948a53cf483ff0a9db794a04735b64b1dbed",
+      "submitted_unix": 1793037585.918813
+    },
+    {
+      "job_id": "3472733",
+      "phase": "reserve",
+      "rep": null,
+      "gpus": 1,
+      "wall_minutes": 3,
+      "script": "/u/jsun20/dynosim_pd/v2/network_probe.sbatch",
+      "script_sha256": "8da3722d00c898a6e6579883b4a2ccb47802e5a5207146cc064626488f931b2c",
+      "submitted_unix": 1793138982.2724123
+    },
+    {
+      "job_id": "3476531",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 27,
+      "script": "/u/jsun20/dynosim_pd/v2/stage_b.sbatch",
+      "script_sha256": "a2d9a99d7548229b9de5f5d0a336d953574d93d16263edf3ee00f55fd942c567",
+      "submitted_unix": 1793198692.0424342
+    },
+    {
+      "job_id": "3477915",
+      "phase": "reserve",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 8,
+      "script": "/u/jsun20/dynosim_pd/v2/stage_b_tail.sbatch",
+      "script_sha256": "fbf6e149d1d0336f1bdc5d373a2aa0b62d080d5ad0ece6ce9dcc3a981e046793",
+      "submitted_unix": 1793216546.6352997
+    },
+    {
+      "job_id": "3478048",
+      "phase": "A",
+      "rep": null,
+      "gpus": 1,
+      "wall_minutes": 20,
+      "script": "/u/jsun20/dynosim_pd/v2/stage_a_holdout.sbatch",
+      "script_sha256": "96c02c6a783d330ad5b38493b2e02bb4c0236734c1136d7d9f48dd92e966b262",
+      "submitted_unix": 1793217668.2764058
+    },
+    {
+      "job_id": "3523366",
+      "phase": "reserve",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 30,
+      "script": "/u/jsun20/dynosim_pd/v2/natural_pilot.sbatch",
+      "script_sha256": "264f376e59467a4ceca5c1b9d907fabcd3856cfe428ed248ceab05feea5fcf11",
+      "submitted_unix": 1793739124.3180091,
+      "purpose": "native_or_calibration"
+    },
+    {
+      "job_id": "3523388",
+      "phase": "reserve",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 35,
+      "script": "/u/jsun20/dynosim_pd/v2/state_isolation.sbatch",
+      "script_sha256": "8b61a6362947fdb6e69c96eac09af335647eafa3738cb526b473fcf19576e712",
+      "submitted_unix": 1793739828.828887,
+      "purpose": "native_or_calibration",
+      "dependency": "afterany:3523366"
+    },
+    {
+      "job_id": "3523450",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 15,
+      "script": "/u/jsun20/dynosim_pd/v2/transfer_calibration.sbatch",
+      "script_sha256": "16b01bf67904c27704f556bb747428642ffaa4508529caa38cb739e49bb4d274",
+      "submitted_unix": 1793741061.3264737,
+      "purpose": "native_or_calibration",
+      "dependency": "afterany:3523388"
+    },
+    {
+      "job_id": "3523453",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 15,
+      "script": "/u/jsun20/dynosim_pd/v2/transfer_validation.sbatch",
+      "script_sha256": "dcb5cb39b5cb0580d44d4d73d23ff7bf0625c264d334b9807b80324aa7839448",
+      "submitted_unix": 1793741123.8205283,
+      "purpose": "native_or_calibration",
+      "dependency": "afterany:3523450"
+    },
+    {
+      "job_id": "3523457",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 15,
+      "script": "/u/jsun20/dynosim_pd/v2/transfer_serving_validation.sbatch",
+      "script_sha256": "4598a1e190b8393bc560e9881a86de8f566ffe574c1034fda027be387f9fb068",
+      "submitted_unix": 1793741321.3927646,
+      "purpose": "native_or_calibration",
+      "dependency": "afterany:3523453"
+    },
+    {
+      "job_id": "3528612",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 5,
+      "script": "/u/jsun20/dynosim_pd/v2/transfer_smoke.sbatch",
+      "script_sha256": "c48af58bbee5c2eae740550ae49a797fc4f6cc95be82a2679a9845a9060a2660",
+      "submitted_unix": 1793816251.4938114,
+      "purpose": "native_or_calibration",
+      "dependency": null
+    },
+    {
+      "job_id": "3529886",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 5,
+      "script": "/u/jsun20/dynosim_pd/v2/transfer_smoke.sbatch",
+      "script_sha256": "c48af58bbee5c2eae740550ae49a797fc4f6cc95be82a2679a9845a9060a2660",
+      "submitted_unix": 1793832586.7346134,
+      "purpose": "native_or_calibration",
+      "dependency": null
+    },
+    {
+      "job_id": "3564018",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 5,
+      "script": "/u/jsun20/dynosim_pd/v2/transfer_smoke.sbatch",
+      "script_sha256": "c48af58bbee5c2eae740550ae49a797fc4f6cc95be82a2679a9845a9060a2660",
+      "submitted_unix": 1794247749.5355146,
+      "purpose": "native_or_calibration",
+      "dependency": null
+    },
+    {
+      "job_id": "3564428",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 15,
+      "script": "/u/jsun20/dynosim_pd/v2/transfer_calibration.sbatch",
+      "script_sha256": "16b01bf67904c27704f556bb747428642ffaa4508529caa38cb739e49bb4d274",
+      "submitted_unix": 1794251775.5744205,
+      "purpose": "native_or_calibration",
+      "dependency": null
+    },
+    {
+      "job_id": "3564430",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 15,
+      "script": "/u/jsun20/dynosim_pd/v2/transfer_validation.sbatch",
+      "script_sha256": "66e9a2dde693a66f3716abee10a8f1f3f962742a575781641ae2da10e6ba3bf7",
+      "submitted_unix": 1794251785.5566397,
+      "purpose": "native_or_calibration",
+      "dependency": "afterany:3564428"
+    },
+    {
+      "job_id": "3564432",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 15,
+      "script": "/u/jsun20/dynosim_pd/v2/transfer_serving_validation.sbatch",
+      "script_sha256": "6fe2ddf7ba64f99e82c486a9a6a637bf18b1b5e31a8d02a6f5df72fe973fc0e9",
+      "submitted_unix": 1794251794.9317753,
+      "purpose": "native_or_calibration",
+      "dependency": "afterany:3564430"
+    },
+    {
+      "job_id": "3574134",
+      "phase": "B",
+      "rep": null,
+      "gpus": 2,
+      "wall_minutes": 15,
+      "script": "/u/jsun20/dynosim_pd/v2/transfer_validation.sbatch",
+      "script_sha256": "8eb039df92a17bd0e8a36bb8ecda4bdc38b594557b096b8f1f93d07d4059cde1",
+      "submitted_unix": 1794350162.6893716,
+      "purpose": "native_or_calibration",
+      "dependency": null
+    },
+    {
+      "job_id": "3587914",
+      "phase": "C",
+      "rep": 0,
+      "gpus": 2,
+      "wall_minutes": 120,
+      "script": "/u/jsun20/dynosim_pd/v2/stage_c.sbatch",
+      "script_sha256": "7846712537d3a23f051382419af13f1541041bd081094ce75fb592dfccdc5821",
+      "submitted_unix": 1794515472.1934752,
+      "purpose": "real_measurement",
+      "dependency": null
+    },
+    {
+      "job_id": "3610785",
+      "phase": "C",
+      "rep": 1,
+      "gpus": 2,
+      "wall_minutes": 68,
+      "script": "/u/jsun20/dynosim_pd/v2/stage_c.sbatch",
+      "script_sha256": "7846712537d3a23f051382419af13f1541041bd081094ce75fb592dfccdc5821",
+      "submitted_unix": 1794791910.9200249,
+      "purpose": "real_measurement",
+      "dependency": null
+    },
+    {
+      "job_id": "3620518",
+      "phase": "C",
+      "rep": 2,
+      "gpus": 2,
+      "wall_minutes": 69,
+      "script": "/u/jsun20/dynosim_pd/v2/stage_c.sbatch",
+      "script_sha256": "7846712537d3a23f051382419af13f1541041bd081094ce75fb592dfccdc5821",
+      "submitted_unix": 1794952440.0134552,
+      "purpose": "real_measurement",
+      "dependency": null
+    },
+    {
+      "job_id": "3625020",
+      "phase": "C",
+      "rep": 2,
+      "gpus": 2,
+      "wall_minutes": 60,
+      "script": "/u/jsun20/dynosim_pd/v2/stage_c.sbatch",
+      "script_sha256": "7846712537d3a23f051382419af13f1541041bd081094ce75fb592dfccdc5821",
+      "submitted_unix": 1795015551.6319487,
+      "purpose": "real_measurement",
+      "dependency": null
+    }
+  ],
+  "budget_revision_note": "User explicitly extended total to 20 GPUh; actual usage and job history preserved. Phase envelopes are ceilings, not automatic job authorization."
+}

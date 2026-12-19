@@ -1,0 +1,350 @@
+{
+  "status": "component_model_exploration_not_dynosim_integration",
+  "source_sha256": {
+    "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/A_3408658/forward/forward-2620868.jsonl": "5d3fff16eeb9c964ce4a171a0c53844afc6f143be576d8986562ed34b7d6991d",
+    "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/A_holdout_3478048/forward/forward-3125306.jsonl": "acd821528a83e9ba4797b97e1a0ac8af2fa6a5d379210a343f435965faa27e58",
+    "/work/nvme/bcjw/jsun20/dynosim_pd/native/transfer/calibration_3564428/data/trials.jsonl": "190d5c8b1012dc91daf104ea539ec55b0814a1834aee2ef6ce1706272a88bb01",
+    "/work/nvme/bcjw/jsun20/dynosim_pd/native/transfer/validation_3574134/data/trials.jsonl": "a1a9102ed588869592b1902e5451ae9bd95dfe291819fe795678f32a59394221"
+  },
+  "forward_training_shapes": {
+    "prefill": 153,
+    "decode": 91
+  },
+  "forward_cross_job": {
+    "prefill": {
+      "n": 8,
+      "mean_ape_pct": 11.204236664372287,
+      "p95_ape_pct": 27.283461905213834
+    },
+    "decode": {
+      "n": 8,
+      "mean_ape_pct": 3.2360257127942975,
+      "p95_ape_pct": 9.620643318336958
+    }
+  },
+  "forward_holdout_predictions": [
+    {
+      "shape": {
+        "kind": "decode",
+        "batch": 3,
+        "new_tokens": 0,
+        "total_context_tokens": 771,
+        "samples": 30,
+        "wall_ms": 57.085963500000005,
+        "cuda_ms": 57.08150291442871
+      },
+      "covered": true,
+      "prediction_ms": 60.642946001826246,
+      "ape_pct": 6.230923126709143
+    },
+    {
+      "shape": {
+        "kind": "decode",
+        "batch": 3,
+        "new_tokens": 0,
+        "total_context_tokens": 3075,
+        "samples": 30,
+        "wall_ms": 56.1589185,
+        "cuda_ms": 56.15401649475098
+      },
+      "covered": true,
+      "prediction_ms": 62.58679938636364,
+      "ape_pct": 11.445877267675016
+    },
+    {
+      "shape": {
+        "kind": "decode",
+        "batch": 3,
+        "new_tokens": 0,
+        "total_context_tokens": 13059,
+        "samples": 30,
+        "wall_ms": 56.1867895,
+        "cuda_ms": 56.182464599609375
+      },
+      "covered": true,
+      "prediction_ms": 58.465348326400004,
+      "ape_pct": 4.055328390670908
+    },
+    {
+      "shape": {
+        "kind": "decode",
+        "batch": 3,
+        "new_tokens": 0,
+        "total_context_tokens": 15363,
+        "samples": 30,
+        "wall_ms": 60.7588685,
+        "cuda_ms": 60.753631591796875
+      },
+      "covered": true,
+      "prediction_ms": 60.612755770833346,
+      "ape_pct": 0.24047967444728313
+    },
+    {
+      "shape": {
+        "kind": "decode",
+        "batch": 6,
+        "new_tokens": 0,
+        "total_context_tokens": 774,
+        "samples": 30,
+        "wall_ms": 60.8662935,
+        "cuda_ms": 60.861663818359375
+      },
+      "covered": true,
+      "prediction_ms": 61.23634550091313,
+      "ape_pct": 0.6079752513813477
+    },
+    {
+      "shape": {
+        "kind": "decode",
+        "batch": 6,
+        "new_tokens": 0,
+        "total_context_tokens": 3078,
+        "samples": 30,
+        "wall_ms": 60.83783,
+        "cuda_ms": 60.83228874206543
+      },
+      "covered": true,
+      "prediction_ms": 62.362951391354,
+      "ape_pct": 2.5068635606398284
+    },
+    {
+      "shape": {
+        "kind": "decode",
+        "batch": 6,
+        "new_tokens": 0,
+        "total_context_tokens": 25350,
+        "samples": 30,
+        "wall_ms": 61.082463000000004,
+        "cuda_ms": 61.07689666748047
+      },
+      "covered": true,
+      "prediction_ms": 61.3019120990105,
+      "ape_pct": 0.3592669454250669
+    },
+    {
+      "shape": {
+        "kind": "decode",
+        "batch": 6,
+        "new_tokens": 0,
+        "total_context_tokens": 27654,
+        "samples": 30,
+        "wall_ms": 61.1098705,
+        "cuda_ms": 61.10465621948242
+      },
+      "covered": true,
+      "prediction_ms": 61.379665375,
+      "ape_pct": 0.44149148540578614
+    },
+    {
+      "shape": {
+        "kind": "prefill",
+        "batch": 3,
+        "new_tokens": 768,
+        "total_context_tokens": 0,
+        "samples": 30,
+        "wall_ms": 95.17149,
+        "cuda_ms": 95.16664123535156
+      },
+      "covered": true,
+      "prediction_ms": 119.29504458333332,
+      "ape_pct": 25.347459184818177
+    },
+    {
+      "shape": {
+        "kind": "prefill",
+        "batch": 3,
+        "new_tokens": 768,
+        "total_context_tokens": 12288,
+        "samples": 30,
+        "wall_ms": 95.44820250000001,
+        "cuda_ms": 95.4449462890625
+      },
+      "covered": true,
+      "prediction_ms": 122.48478866666666,
+      "ape_pct": 28.325924908503804
+    },
+    {
+      "shape": {
+        "kind": "prefill",
+        "batch": 3,
+        "new_tokens": 3072,
+        "total_context_tokens": 0,
+        "samples": 30,
+        "wall_ms": 314.3708425,
+        "cuda_ms": 314.37303161621094
+      },
+      "covered": true,
+      "prediction_ms": 310.13274875,
+      "ape_pct": 1.348119220057745
+    },
+    {
+      "shape": {
+        "kind": "prefill",
+        "batch": 3,
+        "new_tokens": 3072,
+        "total_context_tokens": 12288,
+        "samples": 30,
+        "wall_ms": 338.184146,
+        "cuda_ms": 338.18609619140625
+      },
+      "covered": true,
+      "prediction_ms": 335.32497716666666,
+      "ape_pct": 0.8454473301457905
+    },
+    {
+      "shape": {
+        "kind": "prefill",
+        "batch": 6,
+        "new_tokens": 768,
+        "total_context_tokens": 0,
+        "samples": 30,
+        "wall_ms": 103.8451135,
+        "cuda_ms": 103.84035110473633
+      },
+      "covered": true,
+      "prediction_ms": 119.65474841666666,
+      "ape_pct": 15.224245401461925
+    },
+    {
+      "shape": {
+        "kind": "prefill",
+        "batch": 6,
+        "new_tokens": 768,
+        "total_context_tokens": 24576,
+        "samples": 30,
+        "wall_ms": 106.11906400000001,
+        "cuda_ms": 106.11430358886719
+      },
+      "covered": true,
+      "prediction_ms": 123.48255875,
+      "ape_pct": 16.362276574546478
+    },
+    {
+      "shape": {
+        "kind": "prefill",
+        "batch": 6,
+        "new_tokens": 3072,
+        "total_context_tokens": 0,
+        "samples": 30,
+        "wall_ms": 313.3345045,
+        "cuda_ms": 313.3334655761719
+      },
+      "covered": true,
+      "prediction_ms": 310.53112158333334,
+      "ape_pct": 0.8946933313776285
+    },
+    {
+      "shape": {
+        "kind": "prefill",
+        "batch": 6,
+        "new_tokens": 3072,
+        "total_context_tokens": 24576,
+        "samples": 30,
+        "wall_ms": 337.9685205,
+        "cuda_ms": 337.9685363769531
+      },
+      "covered": true,
+      "prediction_ms": 333.62316675,
+      "ape_pct": 1.2857273640667415
+    }
+  ],
+  "transfer_attention_calibration": {
+    "source_sha256": "190d5c8b1012dc91daf104ea539ec55b0814a1834aee2ef6ce1706272a88bb01",
+    "measurement_transfers": 120,
+    "fit": "nonnegative-intercept linear bytes regression",
+    "scope": "attention C1 observed post-to-DONE, not GDN, queue, or full handoff",
+    "startup_ms": 0.8393196857379741,
+    "bandwidth_gb_s": 110.36327044809924
+  },
+  "transfer_independent_attention": [
+    {
+      "tokens": 256,
+      "concurrency": 1,
+      "n": 30,
+      "mean_ape_pct": 23.801436563309164,
+      "p95_ape_pct": 26.17699664613608
+    },
+    {
+      "tokens": 256,
+      "concurrency": 4,
+      "n": 120,
+      "mean_ape_pct": 69.11513333434986,
+      "p95_ape_pct": 81.08134714314406
+    },
+    {
+      "tokens": 256,
+      "concurrency": 8,
+      "n": 240,
+      "mean_ape_pct": 79.53527679561866,
+      "p95_ape_pct": 88.0956864344157
+    },
+    {
+      "tokens": 1024,
+      "concurrency": 1,
+      "n": 30,
+      "mean_ape_pct": 11.363886059052668,
+      "p95_ape_pct": 32.69444719624147
+    },
+    {
+      "tokens": 1024,
+      "concurrency": 4,
+      "n": 120,
+      "mean_ape_pct": 53.46317087470792,
+      "p95_ape_pct": 70.39641878700193
+    },
+    {
+      "tokens": 1024,
+      "concurrency": 8,
+      "n": 240,
+      "mean_ape_pct": 70.88301554823286,
+      "p95_ape_pct": 83.1172980565523
+    },
+    {
+      "tokens": 4096,
+      "concurrency": 1,
+      "n": 30,
+      "mean_ape_pct": 10.521150620632294,
+      "p95_ape_pct": 10.786414911194626
+    },
+    {
+      "tokens": 4096,
+      "concurrency": 4,
+      "n": 120,
+      "mean_ape_pct": 41.94271546743534,
+      "p95_ape_pct": 67.90385206616202
+    },
+    {
+      "tokens": 4096,
+      "concurrency": 8,
+      "n": 240,
+      "mean_ape_pct": 69.4288138092906,
+      "p95_ape_pct": 84.525488271129
+    },
+    {
+      "tokens": 12288,
+      "concurrency": 1,
+      "n": 30,
+      "mean_ape_pct": 7.955623077151606,
+      "p95_ape_pct": 8.207744022415623
+    },
+    {
+      "tokens": 12288,
+      "concurrency": 4,
+      "n": 120,
+      "mean_ape_pct": 57.52608550499713,
+      "p95_ape_pct": 78.93214936995192
+    },
+    {
+      "tokens": 12288,
+      "concurrency": 8,
+      "n": 240,
+      "mean_ape_pct": 72.41092698884931,
+      "p95_ape_pct": 89.52643819831906
+    }
+  ],
+  "limitations": [
+    "Forward interpolation refuses outside training hull",
+    "Transfer regression trained only C1 attention; concurrency/state require independent calibration",
+    "Component predictions are not request TTFT/TPOT or an installed DynoSim extension"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "policy": "preserve complete frozen prompts; no length-based filtering/truncation",
+  "files": 27,
+  "max_prompt_tokens": 16289,
+  "max_input_plus_output_budget": 16801,
+  "configured_service_capacity": 32768,
+  "raw_inputs_modified": false,
+  "details": [
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep0-c1-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep0-c1-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep0-c2-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep0-c2-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep0-c4-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep0-c4-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep0-c8-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep0-c8-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep1-c8-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep1-c8-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep1-c4-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep1-c4-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep1-c2-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep1-c2-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep1-c1-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep1-c1-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep2-c2-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep2-c2-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep2-c8-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep2-c8-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep2-c1-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep2-c1-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep2-c4-controlled.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/rep2-c4-natural.jsonl",
+      "requests": 116,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/holdout0.jsonl",
+      "requests": 176,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16417,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/holdout1.jsonl",
+      "requests": 176,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    },
+    {
+      "file": "/work/nvme/bcjw/jsun20/dynosim_pd/formal_v2/inputs/holdout2.jsonl",
+      "requests": 176,
+      "max_prompt_tokens": 16289,
+      "max_input_plus_output_budget": 16801,
+      "sha256_matches": true
+    }
+  ]
+}

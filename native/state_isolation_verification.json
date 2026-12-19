@@ -1,0 +1,18 @@
+{
+  "cache_policy": "cold_after_warmup",
+  "user_confirmed": true,
+  "CPU_protocol_tests_passed": 9,
+  "native_state_isolation_passed": true,
+  "native_evidence": "/work/nvme/bcjw/jsun20/dynosim_pd/native/qualification/cold_state/summary.json",
+  "hardware_job_id": "3523388",
+  "hardware_status": "pending_dependency",
+  "all_state_isolation_qualified": false,
+  "hardware_job_budget_GPU_hours_max": 1.1666666666666667,
+  "total_budget_GPU_hours": 20,
+  "sources_sha256": {
+    "v2/client.py": "83e9a64fababe63ed5e90bbbfc15ec83df3e9c9a1dcbc9893333759d784579a2",
+    "v2/state_isolation_driver.py": "552f5abcea2c683a54813ea95b6ea0321b41712c184c54b3508b5b2caf61cf58",
+    "v2/state_isolation.sbatch": "8b61a6362947fdb6e69c96eac09af335647eafa3738cb526b473fcf19576e712",
+    "native/qualify_cold_state.py": "9e10c821a2a273cb3d11fdcaf926af517cd3493302f5e7bfed4215aa80a62105"
+  }
+}
